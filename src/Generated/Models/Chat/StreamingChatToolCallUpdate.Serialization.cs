@@ -107,7 +107,7 @@ namespace OpenAI.Chat
                 }
                 if (prop.NameEquals("type"u8))
                 {
-                    if (prop.Value.ValueKind == JsonValueKind.Null)
+                    if (prop.Value.ValueKind == JsonValueKind.Null || prop.Value.ValueKind == JsonValueKind.String && prop.Value.GetString() == "")
                     {
                         continue;
                     }

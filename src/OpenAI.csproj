@@ -2,7 +2,7 @@
   <PropertyGroup>
     <Description>The official .NET library for the OpenAI service API.</Description>
     <AssemblyTitle>OpenAI client library for .NET</AssemblyTitle>
-
+    <NoWarn>$(NoWarn);NU1507</NoWarn>
     <TargetFrameworks>$(ClientTargetFrameworks)</TargetFrameworks>
   </PropertyGroup>
 
